@@ -1,0 +1,6 @@
+item_id,part_name,quantity,material,supplier,unit_cost_eur,revision,linked_drawing
+A-001,Linear actuator,1,Aluminium,ActuTech,120.00,1,A-001-DRW
+A-002,Mounting bracket,2,Steel,MetalForm,18.50,1,A-002-DRW
+A-003,Guide rail,1,Steel,LinearMotion,35.00,2,A-003-DRW
+A-004,Fastener set,12,Stainless steel,Fixit,0.65,1,A-004-DRW
+A-005,Limit switch,2,Plastic/steel,SensoTech,8.90,1,A-005-DRW

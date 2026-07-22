@@ -1,0 +1,11 @@
+{
+  "item_count": 5,
+  "total_estimated_cost_eur": 217.6,
+  "top_supplier": "ActuTech",
+  "materials": {
+    "Aluminium": 1,
+    "Steel": 2,
+    "Stainless steel": 1,
+    "Plastic/steel": 1
+  }
+}
